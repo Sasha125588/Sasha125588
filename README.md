@@ -10,8 +10,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-CSS          11 mins               ███████████████░░░░░░░░░░   59.68 %
-TypeScript   7 mins                ██████████░░░░░░░░░░░░░░░   40.32 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
