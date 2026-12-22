@@ -10,7 +10,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+JavaScript   6 mins                ███████████▒░░░░░░░░░░░░░   45.15 %
+TypeScript   5 mins                ████████▒░░░░░░░░░░░░░░░░   33.83 %
+CSS          1 min                 ███░░░░░░░░░░░░░░░░░░░░░░   11.99 %
+JSON         0 secs                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.29 %
+jsonc        0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 %
 ```
 
 <!--END_SECTION:waka-->
